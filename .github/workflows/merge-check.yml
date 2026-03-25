@@ -12,6 +12,5 @@ contentType: application/json
 
 data: '{"issueKey":"...", "branch":"...", "policyId": 1}'
 
-ignoreStatusCodes: '422'
 
 
